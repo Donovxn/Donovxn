@@ -1,7 +1,9 @@
+<p>
 <picture>
 <source media="(max-width: 767px)" srcset="images/hero-phone.svg">
 <img src="images/hero-laptop.svg" width="100%" alt="AI does the work. You give the OK. A made-up example: a job is marked done, the invoice is drafted and checked against the quote, and then it waits for a person's OK before it's sent and logged.">
 </picture>
+</p>
 
 **Hi, I'm Donovan.** I own [Eilers Works](https://eilersworks.com), where I build AI that takes on a small business's office work. I'm new to doing this for other businesses, so there's no client work here yet, and you deal with me directly.
 
